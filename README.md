@@ -35,12 +35,12 @@ Because this project pushes CSS 3D transforms to their limits, performance can v
 ## 💡 Credits & Inspiration
 
 - **Creator:** Crafted by **CodeCraze**.
-- **Connect:** Follow on Instagram [@codecraze.dev](https://www.instagram.com/codecraze.dev?igsh=MTFvNGpoNXJxbGtydw==) for more amazing coding projects!
+- **Connect:** Follow on Instagram [@tirth.cmd](https://www.instagram.com/tirth.cmd?igsh=MTFvNGpoNXJxbGtydw==) for more amazing coding projects!
 - **Resources:** 
   - Planetary Information: [Space.com](https://www.space.com)
   - Planet Textures: Sourced from various royalty-free image libraries.
 
 ---
 <div align="center">
-  <i>Keep exploring the cosmos of code! 💫</i>
+ 
 </div>

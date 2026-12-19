@@ -18,8 +18,14 @@ Welcome to the **Solar System Explorer**, a showcase of advanced CSS techniques 
 
 ## 🚀 How to Run
 
-1. **Clone or Download** this repository to your local machine.
-2. Simply double-click and open the `index.html` file in your preferred web browser.
+1. **Clone** this repository (or download it as a ZIP from GitHub):
+
+   ```bash
+   git clone https://github.com/Tirthkapatel/Solar-System.git
+   cd Solar-System
+   ```
+
+2. Simply double-click and open the `index.html` file in your preferred web browser. No build step or server is needed to view it — the compiled `index.html` and `style.css` are included.
    - *Developer Note: If you wish to modify the code, edit the `index.haml` and `style.scss` files and recompile them into HTML and CSS.*
 3. Click on the different planets in the navigation menu to seamlessly fly through the solar system!
 
@@ -35,12 +41,8 @@ Because this project pushes CSS 3D transforms to their limits, performance can v
 ## 💡 Credits & Inspiration
 
 - **Creator:** Crafted by **CodeCraze**.
-- **Connect:** Follow on Instagram [@tirth.cmd](https://www.instagram.com/tirth.cmd?igsh=MTFvNGpoNXJxbGtydw==) for more amazing coding projects!
+- **Connect:** Follow on Instagram [@tirth.cmd](https://www.instagram.com/tirth.cmd/) for more amazing coding projects!
 - **Resources:** 
   - Planetary Information: [Space.com](https://www.space.com)
   - Planet Textures: Sourced from various royalty-free image libraries.
 
----
-<div align="center">
- 
-</div>
